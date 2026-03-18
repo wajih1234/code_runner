@@ -1,0 +1,112 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #1e1e2e;
+  color: #cdd6f4;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 16px;
+  gap: 12px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #181825;
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+
+.header h1 {
+  font-size: 1.2rem;
+  margin-right: auto;
+  color: #cba6f7;
+}
+
+.lang-buttons { display: flex; gap: 8px; }
+
+.lang-btn {
+  padding: 6px 18px;
+  border-radius: 6px;
+  border: 2px solid #45475a;
+  background: transparent;
+  color: #cdd6f4;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.lang-btn:hover { border-color: #cba6f7; color: #cba6f7; }
+.lang-btn.active { background: #cba6f7; color: #1e1e2e; border-color: #cba6f7; font-weight: bold; }
+
+.run-btn {
+  padding: 8px 24px;
+  background: #a6e3a1;
+  color: #1e1e2e;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.run-btn:hover { background: #94d9a0; }
+.run-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Editor */
+.editor-wrapper {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #313244;
+}
+
+/* Output */
+.output-wrapper {
+  background: #181825;
+  border-radius: 10px;
+  border: 1px solid #313244;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.output-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  border-bottom: 1px solid #313244;
+  font-size: 0.85rem;
+  color: #6c7086;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.clear-btn {
+  background: transparent;
+  border: none;
+  color: #6c7086;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+.clear-btn:hover { color: #f38ba8; }
+
+.output {
+  padding: 16px;
+  font-family:'Times New Roman', Times, serif;
+  font-size: 0.95rem;
+  color: #a6e3a1;
+  white-space: pre-wrap;
+  overflow-y: auto;
+}
+
+.output.error { color: #f38ba8; }
