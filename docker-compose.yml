@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  backend:
+    build: ./back
+    ports:
+      - "4000:4000"
+    container_name: code-editor-backend
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:80"
+    container_name: code-editor-frontend
+    depends_on:
+      - backend
